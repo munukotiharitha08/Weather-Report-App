@@ -18,7 +18,7 @@ db = mysql.connector.connect(
 cursor = db.cursor(dictionary=True)
 
 # -------- Weather API --------
-API_KEY = "YOUR_API_KEY"
+API_KEY = "2d9ae201510e30b33596f8d85442759e"
 BASE_URL = "https://api.openweathermap.org/data/2.5/weather"
 
 @app.route("/")
